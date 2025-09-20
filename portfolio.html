@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Avadhanula Aditya — Portfolio</title>
+  <meta name="description" content="Aditya-Avadhanula — Web Developer | Programmer" />
+  <style>
+    :root {
+      --bg:#0f1724;
+      --card:#0b1020;
+      --muted:#9aa4b2;
+      --accent:#06b6d4;
+      --glass:rgba(255,255,255,0.03);
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    * { box-sizing:border-box; transition: all 0.3s ease; }
+    body {
+      margin:0;
+      background:linear-gradient(180deg,#071022 0%,var(--bg) 100%);
+      color:#e6eef6;
+      line-height:1.5;
+    }
+    header {
+      position:sticky;
+      top:0;
+      background:linear-gradient(180deg,rgba(7,16,34,0.6),transparent);
+      backdrop-filter:blur(6px);
+      z-index:50;
+    }
+    .container { max-width:980px; margin:0 auto; padding:24px; }
+    nav { display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-weight:700; letter-spacing:0.6px; font-size:20px; }
+    .nav-links { display:flex; gap:14px; }
+    .nav-links a {
+      color:var(--muted); text-decoration:none; padding:8px 12px;
+      border-radius:8px; font-weight:600; position:relative;
+    }
+    .nav-links a:hover {
+      color:#fff;
+      background:var(--glass);
+      box-shadow:0 0 10px rgba(6,182,212,0.4);
+    }
+    .hero {
+      display:grid; grid-template-columns:1fr; gap:18px; padding:48px 0;
+    }
+    .hero h1 { font-size:32px; margin:0; }
+    .hero p.lead { color:var(--muted); margin:6px 0 0; font-size:18px; }
+    .typing { color:var(--accent); font-weight:700; }
+    .cursor { display:inline-block; width:2px; background:var(--accent); margin-left:2px; animation: blink 0.7s infinite; }
+    @keyframes blink { 0%,50%,100% { opacity:1; } 25%,75% { opacity:0; } }
+    .cta { margin-top:12px; }
+    .btn {
+      display:inline-block; padding:10px 16px; border-radius:10px;
+      background:var(--accent); color:#042027; font-weight:700; text-decoration:none;
+      box-shadow:0 0 12px rgba(6,182,212,0.4);
+    }
+    .btn:hover {
+      background:#04a2bc; color:#fff; transform:translateY(-2px) scale(1.05);
+      box-shadow:0 0 20px rgba(6,182,212,0.6);
+    }
+    section { padding:28px 0; border-top:1px solid rgba(255,255,255,0.02); }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card {
+      background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);
+      padding:16px; border-radius:12px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.6);
+    }
+    .card:hover {
+      transform:translateY(-6px) scale(1.03);
+      box-shadow:0 12px 28px rgba(6,182,212,0.25);
+    }
+    ul.skills {
+      list-style:none; padding:0; margin:8px 0;
+      display:flex; flex-wrap:wrap; gap:8px;
+    }
+    ul.skills li {
+      background:var(--glass); padding:6px 12px;
+      border-radius:999px; color:var(--muted); font-weight:600;
+      cursor:default;
+    }
+    ul.skills li:hover {
+      background:var(--accent); color:#fff; transform:scale(1.1);
+      box-shadow:0 0 10px rgba(6,182,212,0.6);
+    }
+    .projects .proj { display:flex; flex-direction:column; gap:8px; }
+    .proj .meta { color:var(--muted); font-size:13px; }
+    footer { padding:36px 0; color:var(--muted); text-align:center; }
+    a.preview {
+      font-size:13px; color:var(--accent); text-decoration:none; font-weight:700;
+    }
+    a.preview:hover { text-decoration:underline; color:#05c3e0; }
+    /* Responsive tweaks */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 320px;align-items:center}
+      .hero .card{height:100%}
+    }
+    /* Profile image style */
+    .profile-img {
+      width: 100%; max-width: 200px; aspect-ratio: 1/1;
+      border-radius: 50%; object-fit: cover; margin-bottom: 12px;
+      border: 3px solid var(--accent);
+      box-shadow:0 0 20px rgba(6,182,212,0.4);
+    }
+    .profile-img:hover {
+      transform:scale(1.05) rotate(2deg);
+      box-shadow:0 0 25px rgba(6,182,212,0.8);
+    }
+    h2 { margin-bottom:10px; font-size:24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Avadhanula Aditya</div>
+        <div class="nav-links" role="navigation" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Avadhanula Aditya</h1>
+        <p class="lead">
+          <span class="typing"></span><span class="cursor"></span>
+        </p>
+        <p class="lead">Responsible and motivated student with a strong foundation in Frontend Development, seeking opportunities to apply technical skills in real-world projects. Demonstrates strong problem-solving, adaptability, and analytical thinking.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Available for Opportunities</a>
+        </div>
+      </div>
+      <!-- Profile Image + Contact Card -->
+      <div class="card" style="text-align:center">
+        <img src="Sai Aditya.jpg" alt="Avadhanula Aditya" class="profile-img">
+        <h3 style="margin:0 0 6px">Contact</h3>
+        <p class="meta" style="margin:0 0 8px">
+          <a class="preview" href="mailto:adityaavadhanula2005@gmail.com" target="_blank">
+            adityaavadhanula2005@gmail.com
+          </a>
+        </p>
+        <p class="meta">LinkedIn: <a class="preview" href="https://www.linkedin.com/in/sai-aditya-530b2a30a" target="_blank">linkedin.com/in/sai-aditya-530b2a30a</a></p>
+        <p class="meta">GitHub: <a class="preview" href="https://github.com/Aditya-Avadhanula" target="_blank">github.com/Aditya-Avadhanula</a></p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a passionate developer with a strong foundation in frontend development using HTML, CSS, and JavaScript, complemented by design experience with Figma. Beyond web development, I have knowledge in Data Science, MySQL, and data visualization tools like Power BI.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Languages & Tools</h3>
+          <ul class="skills">
+            <li>Python</li><li>C</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Backend / DB</h3>
+          <ul class="skills">
+            <li>REST APIs</li><li>MySQL</li><li>Git</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <ul class="skills">
+            <li>GitHub</li><li>Figma</li><li>Power BI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Intern – Product Engineering (HMIES Solutions Pvt. Ltd.)</h3>
+        <p class="meta">Collaborated on project tasks and assisted in the creation of 10+ reports, summaries, and technical documentation.</p>
+        <h3>Salesforce Developer Virtual Internship</h3>
+        <p class="meta">Engineered an interactive Salesforce Lightning dashboard, integrating Lightning Web Components (LWC) to deliver a 25% faster and more intuitive user experience.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="grid-3">
+        <div class="card proj">
+          <h3>FitLab</h3>
+          <p class="meta">Fitness-focused web app with BMI calculator, personalized diet planning, and fitness tracking to empower users in their health journey.</p>
+          <div style="margin-top:auto">
+            <a class="preview" href="https://github.com/Aditya-Avadhanula" target="_blank">GitHub Repository</a>
+          </div>
+        </div>
+        <div class="card proj">
+          <h3>Data Professional Survey</h3>
+          <p class="meta">Interactive Power BI dashboard analyzing survey responses from data professionals, providing insights on demographics, job roles, salaries, and career satisfaction.</p>
+          <div style="margin-top:auto">
+            <a class="preview" href="https://github.com/Aditya-Avadhanula" target="_blank">GitHub Repository</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let's Connect</h2>
+      <p>📧 <a class="preview" href="mailto:adityaavadhanula2005@gmail.com" target="_blank">adityaavadhanula2005@gmail.com</a></p>
+      <p><a class="preview" href="https://www.linkedin.com/in/sai-aditya-530b2a30a" target="_blank">LinkedIn</a> · 
+         <a class="preview" href="https://github.com/Aditya-Avadhanula" target="_blank">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© "Aditya-Avadhanula" • Minimal responsive portfolio template</small>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const href=a.getAttribute('href');
+        if(href.length>1){
+          e.preventDefault();
+          const el=document.querySelector(href);
+          if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    });
+
+    // Typing animation
+    const roles = ["Web Developer", "Programmer", "Designer"];
+    let roleIndex = 0, charIndex = 0;
+    const typingSpan = document.querySelector(".typing");
+
+    function typeEffect() {
+      if (charIndex < roles[roleIndex].length) {
+        typingSpan.textContent += roles[roleIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(typeEffect, 120);
+      } else {
+        setTimeout(eraseEffect, 1500);
+      }
+    }
+
+    function eraseEffect() {
+      if (charIndex > 0) {
+        typingSpan.textContent = roles[roleIndex].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(eraseEffect, 80);
+      } else {
+        roleIndex = (roleIndex + 1) % roles.length;
+        setTimeout(typeEffect, 500);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      setTimeout(typeEffect, 500);
+    });
+  </script>
+</body>
+</html>
